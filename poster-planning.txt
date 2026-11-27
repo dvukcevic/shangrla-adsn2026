@@ -1,0 +1,42 @@
+# ADSN 2026 poster planning
+
+Format:
+
+- A0 size
+- Portrait orientation
+
+Intro sections:
+
+- Sequential analysis primer
+- Election auditing primer
+- Electoral systems: FPTP & IRV
+
+SHANGRLA section:
+
+- Overall architecture, showcasing the following reusable pieces:
+
+    * `NonnegMean`: tests for 'simple' hypotheses
+    * `eprocess`: building blocks for complex hypotheses
+
+Statistical details/concepts to explain somewhere:
+
+- E-value, e-process, TSM
+- Ville's inequality
+- Combining functions
+
+Diagrams to include in relevant places:
+
+- Multiple 'looks' at data ('peeking')
+- Plots of test processes (for nonnegmean)
+- Node trees (for eprocess)
+
+Examples to showcase (should take up a large section of the poster):
+
+1. A vs B (e.g., two-candidate election, A/B test)
+2. C1 vs C2 vs C3 vs C4 (e.g., FPTP election, multi-arm trial)
+3. Union-intersection test (e.g., AWAIRE)
+
+Things to include:
+
+- Link to the development version of SHANGRLA <https://github.com/dvukcevic/SHANGRLA>
+- Cite the first AWAIRE paper <https://arxiv.org/abs/2307.10972> <https://doi.org/10.1007/978-3-031-43756-4_3>
